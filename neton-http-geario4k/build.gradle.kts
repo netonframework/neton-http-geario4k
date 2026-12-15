@@ -11,7 +11,6 @@ repositories { mavenCentral() }
 
 val rustTriples = mapOf(
     "macosArm64" to "aarch64-apple-darwin",
-    "macosX64" to "x86_64-apple-darwin",
     "linuxX64" to "x86_64-unknown-linux-gnu",
     "linuxArm64" to "aarch64-unknown-linux-gnu",
 )
@@ -23,7 +22,6 @@ val ffiTarget = ffiDir.parentFile.resolve("target")
 
 kotlin {
     macosArm64()
-    macosX64()
     linuxX64()
     linuxArm64()
 
@@ -42,11 +40,9 @@ kotlin {
             dependencies { implementation(kotlin("test")) }
         }
         macosArm64Main.get().dependsOn(nativeMain)
-        macosX64Main.get().dependsOn(nativeMain)
         linuxX64Main.get().dependsOn(nativeMain)
         linuxArm64Main.get().dependsOn(nativeMain)
         macosArm64Test.get().dependsOn(nativeTest)
-        macosX64Test.get().dependsOn(nativeTest)
         linuxX64Test.get().dependsOn(nativeTest)
         linuxArm64Test.get().dependsOn(nativeTest)
     }

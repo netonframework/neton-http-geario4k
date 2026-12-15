@@ -13,7 +13,7 @@ explicit reviewed source checkout (record its commit with your test results):
 ./gradlew -Pgeario.source=/absolute/path/to/geario-http :neton-http-geario4k:compileKotlinMacosArm64
 ```
 
-Supported build targets are macOS ARM64/x64 and Linux ARM64/x64. This is not a claim
+Supported build targets are macOS ARM64 and Linux ARM64/x64. This is not a claim
 that the adapter has passed runtime conformance on those targets; Windows is not declared.
 Canonical engine contract remains in neton-docs `docs/zh-hans/spec/http-engine.md`.
 The original prototype notes are under `neton-http-geario4k/README.md`.
